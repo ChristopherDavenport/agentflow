@@ -29,3 +29,5 @@ versions may break the API.
 - `examples/skills/migrate-api`, an example that uses most of the format.
 - Fixed: a model step's `stuck` may end the workflow, `-->|stuck| failed((failed))`,
   as the design says; the parser refused the end.
+- Dependencies: agentturn and agentturn/session v0.0.43 to v0.0.44,
+  and agentskill v0.0.12 to v0.0.13.
